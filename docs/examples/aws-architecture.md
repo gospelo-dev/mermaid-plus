@@ -4,6 +4,8 @@
 
 gospelo-mermaid-plus draws AWS architecture diagrams with the official AWS Architecture Icons, using Mermaid 12 (ELK layout) through [`@gospelo/mermaid-arch`](https://github.com/gospelo-dev/mermaid-arch). GitHub's own Mermaid renderer has no AWS icons, so each diagram below is committed as a PNG, with its Mermaid source folded in `<details>` and shown again as code underneath.
 
+This page is the rendered showcase. The guide that agents read — icon names, syntax, workflow and theming rules — is in the skill: [references/aws-icons.md](../../skills/claude/gospelo-mermaid-plus/references/aws-icons.md).
+
 ## Get the AWS icon package
 
 Download the Architecture Icons asset package (`Icon-package_*.zip`) from https://aws.amazon.com/architecture/icons/. The icons are AWS artwork: **do not commit or publish the zip** — publish the rendered diagrams, which is how AWS permits the icons to be used. Keep the zip outside the repository (or gitignore it).
@@ -40,7 +42,7 @@ A misspelled icon name stops the render with an `unknown-icon` error that sugges
 
 ## Flowchart with AWS icons
 
-A web app behind CloudFront, with background jobs. Styled with the default color scheme: black links (solid for requests, dashed for protection and logging), groups drawn like `architecture-beta` groups (no fill, light dashed border), and the AWS icon artwork left as is. The dashed links come with `elk.lineHops: false` ([why](../skills/claude/gospelo-mermaid-plus/references/color-scheme.md#dashed-links-need-elklinehops-false)).
+A web app behind CloudFront, with background jobs. Styled with the default color scheme: black links (solid for requests, dashed for protection and logging), groups drawn like `architecture-beta` groups (no fill, light dashed border), and the AWS icon artwork left as is. The dashed links come with `elk.lineHops: false` ([why](../../skills/claude/gospelo-mermaid-plus/references/color-scheme.md#dashed-links-need-elklinehops-false)).
 
 ![diagram](images/aws-architecture-1.png)
 
