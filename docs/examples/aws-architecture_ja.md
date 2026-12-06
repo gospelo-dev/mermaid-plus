@@ -4,6 +4,8 @@ English: [aws-architecture.md](aws-architecture.md)
 
 gospelo-mermaid-plus は、[`@gospelo/mermaid-arch`](https://github.com/gospelo-dev/mermaid-arch) を通して Mermaid 12(ELK レイアウト)で、AWS 公式の Architecture Icons を使った構成図を描けます。GitHub の Mermaid には AWS アイコンが無いため、下の図はどれも PNG としてコミットし、Mermaid のソースを `<details>` に折り畳んだうえで、その下にもコードとして載せています。
 
+このページは描画結果を見せるためのサンプルです。エージェントが読む手引き(アイコンの名前、書き方、手順、配色のルール)は、スキルの中の [references/aws-icons.md](../../skills/claude/gospelo-mermaid-plus/references/aws-icons.md) にあります。
+
 ## AWS アイコンのパッケージを用意する
 
 https://aws.amazon.com/architecture/icons/ から Architecture Icons のパッケージ(`Icon-package_*.zip`)をダウンロードします。アイコンは AWS の著作物です。**zip はコミットも公開もしないでください** — 公開するのは描画した図で、これが AWS の認めているアイコンの使い方です。zip はリポジトリの外に置くか、gitignore してください。
@@ -40,7 +42,7 @@ node $CLI mermaid2png docs/architecture.md --icons-zip $ZIP --background white
 
 ## AWS アイコンを使った flowchart
 
-CloudFront の後ろにある Web アプリと、バックグラウンドのジョブです。既定のカラースキームで色を付けています: 線は黒(リクエストは実線、保護とログは点線)、グループは `architecture-beta` のグループと同じ見た目(塗りなし、淡い点線の枠)、AWS のアイコンの絵はそのままです。点線があるので `elk.lineHops: false` を付けています([理由](../skills/claude/gospelo-mermaid-plus/references/color-scheme.md#dashed-links-need-elklinehops-false))。
+CloudFront の後ろにある Web アプリと、バックグラウンドのジョブです。既定のカラースキームで色を付けています: 線は黒(リクエストは実線、保護とログは点線)、グループは `architecture-beta` のグループと同じ見た目(塗りなし、淡い点線の枠)、AWS のアイコンの絵はそのままです。点線があるので `elk.lineHops: false` を付けています([理由](../../skills/claude/gospelo-mermaid-plus/references/color-scheme.md#dashed-links-need-elklinehops-false))。
 
 ![diagram](images/aws-architecture_ja-1.png)
 

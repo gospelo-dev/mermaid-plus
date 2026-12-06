@@ -8,7 +8,8 @@ description: >
   png", "render mermaid", "apply color scheme", "apply theme", "mermaid
   images", "details fold", wants FA or AWS icons visible on GitHub, or is
   writing/editing Mermaid diagrams that should follow the repository styling
-  conventions.
+  conventions.  For AWS architecture diagrams (icon names, syntax, workflow,
+  complete examples), read references/aws-icons.md.
 ---
 
 # Mermaid → PNG Skill
@@ -122,6 +123,9 @@ icons or are `architecture-beta`):
   available there (no built-in `(cloud)`, `(server)`, ... group icons).
 - Flowcharts are laid out with ELK by default; avoid dagre-only styling.
 
+For AWS icon names, syntax and a complete themed example, see
+[`references/aws-icons.md`](references/aws-icons.md).
+
 Read `references/color-scheme.md` for the full palette mapping, recommended
 icons, blacklist, and override policy.
 
@@ -220,6 +224,11 @@ to pick up a newer Mermaid), delete its PNG and run `mermaid2png` again.
   not bundled: download it from
   <https://aws.amazon.com/architecture/icons/> and pass `--icons-zip`.
   Commit only the rendered PNGs, never the icon package.
+  **Before writing an AWS diagram, read
+  [`references/aws-icons.md`](references/aws-icons.md)**: how to list the
+  icon names (`npx mermaid-arch build-iconpack <zip> --list`), the
+  `form` / `pos` / `group` syntax, the theme → render workflow, and complete
+  flowchart and `architecture-beta` examples.
 
 When publishing images with Font Awesome icons, credit Font Awesome
 (CC BY 4.0) — see `THIRD_PARTY_NOTICES.md`.
